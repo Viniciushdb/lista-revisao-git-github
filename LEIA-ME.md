@@ -1,5 +1,5 @@
-# Lista de Revisão - Git e GitHub
+# Lista de revisão: Git e GitHub
 
-Este repositório contém as respostas comentadas às 10 questões da atividade de Gestão e Qualidade de Software sobre Git e GitHub.
+Atividade de Gestão e Qualidade de Software com as respostas às questões sobre Git e GitHub.
 
-Consulte [README.md](README.md) para o gabarito e os comandos básicos utilizados.
+As alternativas estão organizadas na tabela do [README](README.md).
